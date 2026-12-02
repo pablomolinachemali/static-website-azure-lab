@@ -1,3 +1,6 @@
+## 🎬 Watch Me Build This Lab!
+(https://www.loom.com/share/a9b04e38ed054a12a67621a18bc21718)
+
 # Lab 01 | Hosting a Static Website in Azure
 
 ![Azure](https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4)
